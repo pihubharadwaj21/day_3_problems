@@ -5,17 +5,25 @@ public class Sample
     public static void main(String [] args)
     {
         Scanner sc = new Scanner(System.in);
-        System.out.println(" Enter first number");
+        System.out.println(" Enter the number");
         int n1 = sc.nextInt();
-        System.out.println("Enter second number");
-        int n2 = sc.nextInt();
-        int rem = 0;
-        while(n2 != 0)
+        int temp;
+        int d;
+        int sum = 0;
+        temp = n1;
+        while(n1 != 0)
         {
-            rem = n1%n2;
-            n1=n2;
-            n2=rem;
+            d = n1%10;
+            sum += d*d*d;
+            n1 = n1/10;
         }
-        System.out.println("The greatest coomon divisor is : "+ n1);
+        if(sum == temp)
+        {
+            System.out.println("The number armstrong number");
+        }
+        else
+        {
+            System.out.println("The number is not armstrong number");
+        }
     }
 }
