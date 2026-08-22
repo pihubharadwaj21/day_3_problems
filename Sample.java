@@ -5,24 +5,17 @@ public class Sample
     public static void main(String [] args)
     {
         Scanner sc = new Scanner(System.in);
-        System.out.println(" Enter a number");
-        int n = sc.nextInt();
-        int d;
-        int rev = 0;
-        int check = n;
-        while(n>0)
+        System.out.println(" Enter first number");
+        int n1 = sc.nextInt();
+        System.out.println("Enter second number");
+        int n2 = sc.nextInt();
+        int rem = 0;
+        while(n2 != 0)
         {
-            d = n%10;
-            rev = rev*10+d;
-            n=n/10;
+            rem = n1%n2;
+            n1=n2;
+            n2=rem;
         }
-        if(rev == check)
-        {
-            System.out.println("The number is palimdrome");
-        }
-        else
-        {
-            System.out.println("The number is not palindrome");
-        }
+        System.out.println("The greatest coomon divisor is : "+ n1);
     }
 }
